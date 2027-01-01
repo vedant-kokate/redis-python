@@ -1,5 +1,3 @@
-[![progress-banner](https://backend.codecrafters.io/progress/redis/5524b540-1740-470e-a270-03e30a7b6e93)](https://app.codecrafters.io/users/vedant-kokate?r=2qF)
-
 # Redis server in Python
 
 A Redis-compatible server written from scratch in Python, using only the standard library (`socket`, `threading`, `bisect`). `redis-cli` can talk to it. It supports strings, lists, streams, sorted sets, geospatial commands, bitmaps, transactions with `WATCH`, pub/sub, users and passwords, RDB and AOF persistence, and primary/replica replication with `WAIT`.
@@ -135,3 +133,5 @@ Requires [uv](https://docs.astral.sh/uv/) and Python 3.14 or newer.
 ./your_program.sh --port 6380 --replicaof "localhost 6379"
 ./your_program.sh --dir /tmp/redis --dbfilename dump.rdb --appendonly yes
 ```
+
+[![progress-banner](https://backend.codecrafters.io/progress/redis/5524b540-1740-470e-a270-03e30a7b6e93)](https://app.codecrafters.io/users/vedant-kokate?r=2qF)
